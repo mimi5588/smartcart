@@ -151,8 +151,8 @@ function App() {
         </article>
         <article>
           <p className="eyebrow">Military Service</p>
-          <p className="muted">2019 - 2022</p>
           <h2>Network Manager, Cyber Defense and Telecommunications</h2>
+          <p className="muted">2019 - 2022</p>
           <div className="volunteering-block">
             <p className="eyebrow">Volunteering</p>
             <p>
