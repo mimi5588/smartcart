@@ -77,7 +77,7 @@ function App() {
             Support center manager and technical support professional with hands-on enterprise experience in defense-sector computing environments, operations leadership, SLA management, and information systems.
           </p>
           <div className="actions" aria-label="Contact actions">
-            <a className="button primary" href={emailUrl}>Email May</a>
+            <a className="button primary" href={emailUrl}>Contact</a>
             <a className="button secondary" href="/May-Cohen-CV.doc" download>Download CV</a>
             <a className="button secondary" href={linkedInUrl} target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
@@ -150,12 +150,15 @@ function App() {
           </p>
         </article>
         <article>
-          <p className="eyebrow">Service & Volunteering</p>
           <h2>Network Manager, Cyber Defense and Telecommunications</h2>
-          <p className="muted">Military service, 2019 - 2022</p>
-          <p>
-            Volunteer mentor in the Perach Project, supporting social and educational development for elementary-school students.
-          </p>
+          <p className="eyebrow">Military Service</p>
+          <p className="muted">2019 - 2022</p>
+          <div className="volunteering-block">
+            <p className="eyebrow">Volunteering</p>
+            <p>
+              Volunteer mentor in the Perach Project, supporting social and educational development for elementary-school students.
+            </p>
+          </div>
         </article>
       </section>
 
